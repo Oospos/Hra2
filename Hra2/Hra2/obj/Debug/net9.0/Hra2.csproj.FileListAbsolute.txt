@@ -1,0 +1,14 @@
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\obj\Debug\net9.0\Hra2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\obj\Debug\net9.0\Hra2.AssemblyInfoInputs.cache
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\obj\Debug\net9.0\Hra2.AssemblyInfo.cs
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\obj\Debug\net9.0\Hra2.csproj.CoreCompileInputs.cache
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\bin\Debug\net9.0\Hra2.exe
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\bin\Debug\net9.0\Hra2.deps.json
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\bin\Debug\net9.0\Hra2.runtimeconfig.json
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\bin\Debug\net9.0\Hra2.dll
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\bin\Debug\net9.0\Hra2.pdb
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\obj\Debug\net9.0\Hra2.dll
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\obj\Debug\net9.0\refint\Hra2.dll
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\obj\Debug\net9.0\Hra2.pdb
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\obj\Debug\net9.0\Hra2.genruntimeconfig.cache
+C:\Users\filis\OneDrive\Plocha\Skola\1C_SŠ_ukoly\1C\PM\C#\Hra2\Hra2\obj\Debug\net9.0\ref\Hra2.dll
